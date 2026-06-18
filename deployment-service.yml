@@ -2,20 +2,20 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: mob
+  name: dlz
 spec:
   replicas: 3
   selector:
     matchLabels:
-      app: mob
+      app: dlz
   template:
     metadata:
       labels:
-        app: mob
+        app: dlz
     spec:
       containers:
       - name: flm
-        image: shaikmustafa/anath:v1
+        image: shaikmustafa/mob:app
         ports:
         - containerPort: 3000   # Use port 3000
 
@@ -23,10 +23,10 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: mob-service
+  name: dlz-service
 spec:
   selector:
-    app: mob
+    app: dlz
   ports:
   - protocol: TCP
     port: 80                 # Expose port 80
