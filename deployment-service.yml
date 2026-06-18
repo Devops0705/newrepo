@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: flm
-        image: shaikmustafa/mob:app
+        image: dockerh0705/mob:app
         ports:
         - containerPort: 3000   # Use port 3000
 
